@@ -50,7 +50,7 @@ const HomePage: React.FC = () => {
         const commonProps = {
             value: content[field],
             onChange: (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => handleTextChange(field, e.target.value),
-            className: `${className} bg-primary/10 border border-primary rounded-md p-1 w-full focus:outline-none focus:ring-2 focus:ring-primary`,
+            className: `${className?.replace(/text-textSecondary|dark:text-dark_textSecondary/g, '')} bg-primary/10 dark:bg-dark_surface text-textPrimary dark:text-dark_textPrimary border border-primary rounded-md p-1 w-full focus:outline-none focus:ring-2 focus:ring-primary`,
         };
 
         return textarea ? <textarea {...commonProps} rows={4} /> : <input type="text" {...commonProps} />;

@@ -90,7 +90,7 @@ const ProgrammesPage: React.FC = () => {
         value={value}
         onChange={handleFormChange}
         required
-        className="w-full px-4 py-2 bg-background dark:bg-dark_background border border-border dark:border-dark_border rounded-lg focus:ring-primary focus:border-primary"
+        className="w-full px-4 py-2 bg-background dark:bg-dark_background border border-border dark:border-dark_border rounded-lg focus:ring-primary focus:border-primary text-textPrimary dark:text-dark_textPrimary"
         {...(Component === 'textarea' && { rows: 4 })}
       />
     </div>
@@ -181,7 +181,7 @@ const ProgrammesPage: React.FC = () => {
                 <FormField name="instructor" label="Instructor" value={currentProgramme.instructor || ''} />
                 <div>
                     <label htmlFor="level" className="block text-sm font-medium text-textSecondary dark:text-dark_textSecondary mb-1">Level</label>
-                    <select id="level" name="level" value={currentProgramme.level || 'Beginner'} onChange={handleFormChange} className="w-full px-4 py-2 bg-background dark:bg-dark_background border border-border dark:border-dark_border rounded-lg focus:ring-primary focus:border-primary">
+                    <select id="level" name="level" value={currentProgramme.level || 'Beginner'} onChange={handleFormChange} className="w-full px-4 py-2 bg-background dark:bg-dark_background border border-border dark:border-dark_border rounded-lg focus:ring-primary focus:border-primary text-textPrimary dark:text-dark_textPrimary">
                         <option>Beginner</option>
                         <option>Intermediate</option>
                         <option>Advanced</option>

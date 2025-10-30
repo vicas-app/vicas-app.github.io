@@ -62,22 +62,22 @@ const ProductsPage: React.FC = () => {
             <div className="flex items-center gap-4 mb-4">
               {getIcon(product.icon, {className: "w-12 h-12 text-primary"})}
               {isEditMode ? 
-                <input value={product.name} onChange={(e) => handleProductChange(pIndex, 'name', e.target.value)} className="text-4xl font-bold bg-transparent border-b-2 border-primary/50 w-full" />
+                <input value={product.name} onChange={(e) => handleProductChange(pIndex, 'name', e.target.value)} className="text-4xl font-bold bg-transparent border-b-2 border-primary/50 w-full text-textPrimary dark:text-dark_textPrimary" />
                 : <h2 className="text-4xl font-bold text-textPrimary dark:text-dark_textPrimary">{product.name}</h2>
               }
             </div>
             {isEditMode ?
-              <textarea value={product.tagline} onChange={(e) => handleProductChange(pIndex, 'tagline', e.target.value)} className="text-lg font-semibold text-primary mb-4 bg-transparent border-b-2 border-primary/50 w-full" rows={2}/>
-              : <p className="text-lg font-semibold text-primary mb-4">{product.tagline}</p>
+              <textarea value={product.tagline} onChange={(e) => handleProductChange(pIndex, 'tagline', e.target.value)} className="text-lg font-semibold text-primary dark:text-green-400 mb-4 bg-transparent border-b-2 border-primary/50 w-full" rows={2}/>
+              : <p className="text-lg font-semibold text-primary dark:text-green-400 mb-4">{product.tagline}</p>
             }
               {isEditMode ?
-              <textarea value={product.description} onChange={(e) => handleProductChange(pIndex, 'description', e.target.value)} className="text-textSecondary dark:text-dark_textSecondary leading-relaxed bg-transparent border-b-2 border-primary/50 w-full" rows={4}/>
+              <textarea value={product.description} onChange={(e) => handleProductChange(pIndex, 'description', e.target.value)} className="text-textSecondary dark:text-dark_textPrimary leading-relaxed bg-transparent border-b-2 border-primary/50 w-full" rows={4}/>
               : <p className="text-textSecondary dark:text-dark_textSecondary leading-relaxed">{product.description}</p>
             }
             {isEditMode && (
                 <div className="mt-4">
                     <label className="block text-sm font-semibold text-textSecondary dark:text-dark_textSecondary mb-1">Product URL</label>
-                    <input type="url" value={product.url} onChange={(e) => handleProductChange(pIndex, 'url', e.target.value)} className="text-textSecondary dark:text-dark_textSecondary leading-relaxed bg-transparent border-b-2 border-primary/50 w-full" />
+                    <input type="url" value={product.url} onChange={(e) => handleProductChange(pIndex, 'url', e.target.value)} className="text-textSecondary dark:text-dark_textPrimary leading-relaxed bg-transparent border-b-2 border-primary/50 w-full" />
                 </div>
             )}
           </Editable>
@@ -98,12 +98,12 @@ const ProductsPage: React.FC = () => {
                           const newFeatures = [...product.features];
                           newFeatures[fIndex].name = e.target.value;
                           handleProductChange(pIndex, 'features', newFeatures);
-                        }} className="font-semibold bg-transparent border-b border-primary/50 w-full"/>
+                        }} className="font-semibold bg-transparent border-b border-primary/50 w-full text-textPrimary dark:text-dark_textPrimary"/>
                         <textarea value={feature.description} onChange={(e) => {
                             const newFeatures = [...product.features];
                             newFeatures[fIndex].description = e.target.value;
                             handleProductChange(pIndex, 'features', newFeatures);
-                        }} className="text-sm bg-transparent border-b border-primary/50 w-full" rows={2}/>
+                        }} className="text-sm bg-transparent border-b border-primary/50 w-full text-textPrimary dark:text-dark_textPrimary" rows={2}/>
                       </div>
                       : <div>
                           <h4 className="font-semibold text-textPrimary dark:text-dark_textPrimary">{feature.name}</h4>

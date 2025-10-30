@@ -48,7 +48,7 @@ const AboutPage: React.FC = () => {
         }
     };
 
-    const commonInputClass = "bg-primary/10 border border-primary rounded-md p-1 w-full focus:outline-none focus:ring-2 focus:ring-primary";
+    const commonInputClass = "bg-primary/10 dark:bg-dark_surface text-textPrimary dark:text-dark_textPrimary border border-primary rounded-md p-1 w-full focus:outline-none focus:ring-2 focus:ring-primary";
 
   return (
     <div>
@@ -149,8 +149,8 @@ const AboutPage: React.FC = () => {
                 </Editable>
                 <Editable name="Member Role">
                   {isEditMode ? 
-                    <input value={member.role} onChange={e => handleTeamChange(index, 'role', e.target.value)} className={`${commonInputClass} text-center text-primary font-semibold mb-2`} /> :
-                    <p className="text-primary font-semibold mb-2">{member.role}</p>
+                    <input value={member.role} onChange={e => handleTeamChange(index, 'role', e.target.value)} className={`${commonInputClass} text-center text-primary dark:text-green-400 font-semibold mb-2`} /> :
+                    <p className="text-primary dark:text-green-400 font-semibold mb-2">{member.role}</p>
                   }
                 </Editable>
                 <Editable name="Member Bio">

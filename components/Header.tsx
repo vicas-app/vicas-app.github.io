@@ -42,7 +42,7 @@ const Header: React.FC = () => {
 
   const [isLogoModalOpen, setIsLogoModalOpen] = useState(false);
   const [newLogoUrl, setNewLogoUrl] = useState('');
-
+  
 
   const activeLinkStyle = {
     color: '#6a996d',
@@ -213,7 +213,7 @@ const Header: React.FC = () => {
               value={newLogoUrl}
               onChange={(e) => setNewLogoUrl(e.target.value)}
               placeholder="https://example.com/logo.png"
-              className="w-full px-4 py-2 bg-background dark:bg-dark_background border border-border dark:border-dark_border rounded-lg focus:ring-primary focus:border-primary"
+              className="w-full px-4 py-2 bg-background dark:bg-dark_background border border-border dark:border-dark_border rounded-lg focus:ring-primary focus:border-primary text-textPrimary dark:text-dark_textPrimary"
             />
              <p className="text-xs text-textSecondary dark:text-dark_textSecondary mt-2">Leave empty to use the default SVG logo.</p>
           </div>

@@ -37,7 +37,7 @@ const ContactPage: React.FC = () => {
         updateData(`contact/${String(field)}`, value);
     };
 
-    const commonInputClass = "bg-primary/10 border border-primary rounded-md p-1 w-full focus:outline-none focus:ring-2 focus:ring-primary text-textSecondary dark:text-dark_textSecondary";
+    const commonInputClass = "bg-primary/10 dark:bg-dark_surface border border-primary rounded-md p-1 w-full focus:outline-none focus:ring-2 focus:ring-primary text-textPrimary dark:text-dark_textPrimary";
 
   const handleFormChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
@@ -90,15 +90,15 @@ const ContactPage: React.FC = () => {
                 )}
               <div>
                 <label htmlFor="name" className="sr-only">Name</label>
-                <input type="text" name="name" id="name" required value={formData.name} onChange={handleFormChange} disabled={isSubmitting} className="w-full px-4 py-3 bg-background dark:bg-dark_background border border-border dark:border-dark_border rounded-lg focus:ring-primary focus:border-primary placeholder-textSecondary disabled:opacity-50" placeholder="Your Name" />
+                <input type="text" name="name" id="name" required value={formData.name} onChange={handleFormChange} disabled={isSubmitting} className="w-full px-4 py-3 bg-background dark:bg-dark_background border border-border dark:border-dark_border rounded-lg focus:ring-primary focus:border-primary placeholder-textSecondary disabled:opacity-50 text-textPrimary dark:text-dark_textPrimary" placeholder="Your Name" />
               </div>
               <div>
                 <label htmlFor="email" className="sr-only">Email</label>
-                <input type="email" name="email" id="email" required value={formData.email} onChange={handleFormChange} disabled={isSubmitting} className="w-full px-4 py-3 bg-background dark:bg-dark_background border border-border dark:border-dark_border rounded-lg focus:ring-primary focus:border-primary placeholder-textSecondary disabled:opacity-50" placeholder="Your Email" />
+                <input type="email" name="email" id="email" required value={formData.email} onChange={handleFormChange} disabled={isSubmitting} className="w-full px-4 py-3 bg-background dark:bg-dark_background border border-border dark:border-dark_border rounded-lg focus:ring-primary focus:border-primary placeholder-textSecondary disabled:opacity-50 text-textPrimary dark:text-dark_textPrimary" placeholder="Your Email" />
               </div>
               <div>
                 <label htmlFor="message" className="sr-only">Message</label>
-                <textarea name="message" id="message" rows={5} required value={formData.message} onChange={handleFormChange} disabled={isSubmitting} className="w-full px-4 py-3 bg-background dark:bg-dark_background border border-border dark:border-dark_border rounded-lg focus:ring-primary focus:border-primary placeholder-textSecondary disabled:opacity-50" placeholder="Your Message"></textarea>
+                <textarea name="message" id="message" rows={5} required value={formData.message} onChange={handleFormChange} disabled={isSubmitting} className="w-full px-4 py-3 bg-background dark:bg-dark_background border border-border dark:border-dark_border rounded-lg focus:ring-primary focus:border-primary placeholder-textSecondary disabled:opacity-50 text-textPrimary dark:text-dark_textPrimary" placeholder="Your Message"></textarea>
               </div>
               <div>
                 <button type="submit" disabled={isSubmitting} className="w-full bg-gradient-to-r from-primary to-primary-dark text-white font-semibold py-3 rounded-lg hover:shadow-lg hover:shadow-primary/20 hover:scale-105 transform transition-all duration-300 disabled:opacity-50">

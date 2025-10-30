@@ -12,10 +12,10 @@ import ProgrammesPage from './pages/ProgrammesPage';
 import CustomCursor from './components/CustomCursor';
 import PageTransition from './components/PageTransition';
 import CookieConsent from './components/CookieConsent';
-import Chatbot from './components/Chatbot';
 import LoginPage from './pages/LoginPage';
 import { useData } from './contexts/DataContext';
 import Atom from './components/Atom';
+import AIAssistant from './components/AIAssistant';
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -66,8 +66,8 @@ const App: React.FC = () => {
         <main className="flex-grow [perspective:2000px]">
           <AnimatedRoutes />
         </main>
+        <AIAssistant />
         <Footer />
-        <Chatbot />
       </div>
     </>
   );

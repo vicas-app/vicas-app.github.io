@@ -53,3 +53,8 @@ export interface CaseStudy {
   challenge: string;
   solution: string;
 }
+
+export interface ChatMessage {
+  role: 'user' | 'assistant';
+  content: string;
+}

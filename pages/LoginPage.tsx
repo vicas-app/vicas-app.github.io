@@ -65,7 +65,7 @@ const LoginPage: React.FC = () => {
                   required
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="w-full px-4 py-3 bg-background dark:bg-dark_background border border-border dark:border-dark_border rounded-lg focus:ring-primary focus:border-primary placeholder-textSecondary"
+                  className="w-full px-4 py-3 bg-background dark:bg-dark_background border border-border dark:border-dark_border rounded-lg focus:ring-primary focus:border-primary placeholder-textSecondary text-textPrimary dark:text-dark_textPrimary"
                   placeholder="Email address"
                   disabled={isLoading}
                 />
@@ -80,7 +80,7 @@ const LoginPage: React.FC = () => {
                   required
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  className="w-full px-4 py-3 bg-background dark:bg-dark_background border border-border dark:border-dark_border rounded-lg focus:ring-primary focus:border-primary placeholder-textSecondary"
+                  className="w-full px-4 py-3 bg-background dark:bg-dark_background border border-border dark:border-dark_border rounded-lg focus:ring-primary focus:border-primary placeholder-textSecondary text-textPrimary dark:text-dark_textPrimary"
                   placeholder="Password"
                   disabled={isLoading}
                 />

@@ -75,7 +75,7 @@ const BlogPage: React.FC = () => {
         value={value}
         onChange={handleFormChange}
         required
-        className="w-full px-4 py-2 bg-background dark:bg-dark_background border border-border dark:border-dark_border rounded-lg focus:ring-primary focus:border-primary"
+        className="w-full px-4 py-2 bg-background dark:bg-dark_background border border-border dark:border-dark_border rounded-lg focus:ring-primary focus:border-primary text-textPrimary dark:text-dark_textPrimary"
         {...(Component === 'textarea' && { rows: 4 })}
       />
     </div>
